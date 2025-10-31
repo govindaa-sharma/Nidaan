@@ -1,0 +1,28 @@
+# ===== Core Python =====
+numpy==1.26.4
+pandas==2.2.2
+
+# ===== Deep Learning =====
+tensorflow==2.15.0
+# (You can use tensorflow-gpu==2.15.0 if you have a GPU)
+
+# ===== Image Processing =====
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# ===== Flask Web API =====
+Flask==3.0.3
+Werkzeug==3.0.3
+
+# ===== Utilities =====
+matplotlib==3.9.2
+scikit-learn==1.5.2
+tqdm==4.66.5
+
+# ===== Optional (for compatibility & saving/loading models) =====
+h5py==3.11.0
+
+# ===== Augmentation / EfficientNet base =====
+tensorflow_hub==0.16.1
+tensorflow_addons==0.22.0
+
