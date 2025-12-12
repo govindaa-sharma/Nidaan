@@ -1,0 +1,20 @@
+# Ignore model files
+models/
+*.h5
+*.keras
+*.tflite
+*.onnx
+
+# Ignore datasets
+data/
+!data/crop_classifier/     # allow folder structure if needed
+!data/disease_data/
+
+# Ignore checkpoints & logs
+logs/
+*.ckpt
+
+# Ignore Colab temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.DS_Store
